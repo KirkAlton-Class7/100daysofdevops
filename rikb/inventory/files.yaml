@@ -1,0 +1,25 @@
+revision: b50f142a949d714192097fbdda0612518c44eed2
+total: 186
+root_landmarks:
+  - README.md
+  - main.tf
+file_groups:
+  - extension: .py
+    count: 74
+    kind: Python
+  - extension: .tf
+    count: 55
+    kind: Terraform
+  - extension: .sh
+    count: 11
+    kind: shell
+  - extension: .yaml
+    count: 6
+    kind: YAML
+  - extension: .md
+    count: 5
+    kind: Markdown
+  - extension: .yml
+    count: 2
+    kind: YAML
+reproduce: git ls-tree -r --name-only <revision>
